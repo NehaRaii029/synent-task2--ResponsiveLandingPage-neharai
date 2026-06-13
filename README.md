@@ -1,1 +1,1 @@
-# synent-task2--ResponsiveLandingPage-neharai
+# synent-task2-ResponsiveLandingPage-neharai
