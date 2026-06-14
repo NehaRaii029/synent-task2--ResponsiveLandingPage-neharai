@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Responsive Landing Page
 
 A responsive landing page created using HTML and CSS.
@@ -15,3 +16,6 @@ A responsive landing page created using HTML and CSS.
 
 ## Author
 Neha Rai
+=======
+# synent-task2-ResponsiveLandingPage-neharai
+>>>>>>> bc860d8e7caf1d1e17f5550bd804ffa754ce1dcb
